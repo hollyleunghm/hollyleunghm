@@ -1,33 +1,32 @@
 # Hi, I'm Holly 👋
 
-<!-- TODO(你填): 一句自我定位，例如 "Data & AI practitioner based in Hong Kong." -->
-Data & AI practitioner who turns messy, real-world — and especially **Chinese-language** —
-data into reliable, structured insight.
+I build **LLM applications** and **data pipelines** — with a focus on the hard parts of
+**Chinese-language** data that generic tooling gets wrong.
 
-### 🔭 What I work on
-- **LLM applications** — chatbots and tooling built on the Claude / Anthropic API
+A common thread in my work is **correctness**: pipelines that reconcile back to the source,
+conversions that don't silently corrupt names, and services that verify every request.
+
+**What I do**
+- **LLM apps** — chatbots & tooling on the Claude / Anthropic API (webhooks, memory, guardrails)
 - **Data extraction & ETL** — turning PDFs and web sources into clean, *verified* datasets
 - **Chinese NLP** — Traditional-Chinese & Cantonese-aware text processing
+- **AI products** — prototyping AI-assisted tools end to end
 
-### 🧰 Tech
-`Python` · `pandas` · `jieba` · `OpenCC` · `FastAPI` · `Claude API` · web scraping (`Playwright` / `requests`)
+**Tech**
+`Python` · `pandas` · `FastAPI` · `Claude API` · `jieba` · `OpenCC` · `pdfminer.six` · web scraping (`Playwright` / `requests`)
 
-### 📌 Featured projects
-| Project | What it shows |
+**Featured projects** (code on GitHub)
+
+| Project | Highlights |
 |---|---|
-| **[line-claude-bot](https://github.com/hollyleunghm/line-claude-bot)** | LLM chatbot on the Claude API — FastAPI webhook, per-user memory, signature verification, two deploy paths |
-| **[AD Document Pro](https://github.com/hollyleunghm/addp-demo)** ([live demo](https://addp-demo.netlify.app/)) | AI-assisted film-production planning prototype — 10-step workflow, Vision-AI scout, marketplace |
-| **[chinese-text-toolkit](https://github.com/hollyleunghm/chinese-text-toolkit)** | Traditional-Chinese & Cantonese-aware NLP — segmentation, keywords, safe S↔T conversion with risk preview |
+| **[line-claude-bot](https://github.com/hollyleunghm/line-claude-bot)** | LINE chatbot on the Claude API — FastAPI webhook with HMAC **signature verification**, per-user & per-group memory, allowlist / trigger guardrails, two deploy paths |
+| **[chinese-text-toolkit](https://github.com/hollyleunghm/chinese-text-toolkit)** | Traditional-Chinese & Cantonese NLP — segmentation, TF-IDF / TextRank keywords, name-density, and a **safe** Simplified↔Traditional converter that previews risky one-to-many changes and protects Cantonese characters |
 
-_More projects (incl. a PDF → verified-dataset ETL pipeline that reconciled 1,700+ official grant records to a 100% match against published totals) available on request._
+**More work**
+- **AD Document Pro** — AI-assisted film-production planning tool (concept → shoot-ready package in 10 steps)
+- **TAKE ONE** — AI film platform concept
+- **HKADC grants analysis** — a PDF → verified-dataset **ETL pipeline**: extracted **1,700+** government grant records from 12 official PDFs and reconciled every period's totals to a **100% match** against the published figures *(code on request)*
+- **Interview-archive pipeline** — multi-source web scraping + **fuzzy-match deduplication** ETL that consolidated **90+** interview articles into a structured, searchable metadata catalogue *(private)*
 
-### 📫 Find me
-<!-- TODO(你填): 揀你想公開嘅聯絡方式，唔想公開就刪走呢段 -->
-- LinkedIn: <你的 LinkedIn URL>
-- Email: <你想喺 CV / profile 公開嘅 email>
-
-<!--
-備註（唔會顯示）：
-- 上面 3 條 project 連結，會喺你用 hollyleunghm 帳號開好同名 repo 之後自動生效。
-- 呢個 repo 名一定要等於你嘅 GitHub username（hollyleunghm），README 先會出現喺 profile 首頁。
--->
+**Find me**
+- LinkedIn: https://www.linkedin.com/in/holly-l-395218152/
