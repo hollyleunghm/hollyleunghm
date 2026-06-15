@@ -16,8 +16,10 @@ data into reliable, structured insight.
 | Project | What it shows |
 |---|---|
 | **[line-claude-bot](https://github.com/hollyleunghm/line-claude-bot)** | LLM chatbot on the Claude API — FastAPI webhook, per-user memory, signature verification, two deploy paths |
-| **[hkadc-grants-analysis](https://github.com/hollyleunghm/hkadc-grants-analysis)** | Extracted & reconciled 1,700+ grant records from 12 official PDFs — matched published totals 100% |
+| **[AD Document Pro](https://github.com/hollyleunghm/addp-demo)** ([live demo](https://addp-demo.netlify.app/)) | AI-assisted film-production planning prototype — 10-step workflow, Vision-AI scout, marketplace |
 | **[chinese-text-toolkit](https://github.com/hollyleunghm/chinese-text-toolkit)** | Traditional-Chinese & Cantonese-aware NLP — segmentation, keywords, safe S↔T conversion with risk preview |
+
+_More projects (incl. a PDF → verified-dataset ETL pipeline that reconciled 1,700+ official grant records to a 100% match against published totals) available on request._
 
 ### 📫 Find me
 <!-- TODO(你填): 揀你想公開嘅聯絡方式，唔想公開就刪走呢段 -->
